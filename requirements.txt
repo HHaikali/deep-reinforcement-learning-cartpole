@@ -1,0 +1,5 @@
+gymnasium[classic-control]>=1.0,<2
+numpy>=1.26
+matplotlib>=3.8
+streamlit>=1.40
+torch>=2.4
